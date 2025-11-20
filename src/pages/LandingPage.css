@@ -1,0 +1,54 @@
+.landing-root {
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.landing-header {
+  position: fixed;
+  top: 16px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.landing-header-capsule {
+  pointer-events: auto;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.landing-login-button {
+  border-radius: 999px;
+  border: 1px solid #111111;
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: #111111;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, transform 0.1s ease,
+    box-shadow 0.15s ease;
+}
+
+.landing-login-button:hover {
+  background-color: #000000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+  transform: translateY(-1px);
+}
+
+.landing-login-button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.landing-main {
+  min-height: 100vh;
+}
+
+

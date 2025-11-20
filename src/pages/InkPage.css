@@ -1,0 +1,67 @@
+.ink-root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+}
+
+.ink-orb {
+  width: 150px;
+  height: 150px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ink-orb::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background-color: #000000;
+  filter: blur(8px);
+  transform: scale(1.05);
+}
+
+.ink-eyes {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 30px;
+  transform: translate(var(--eye-x, 0px), var(--eye-y, 0px));
+  transition: transform 0.1s ease-out;
+}
+
+.ink-eye {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  animation: ink-blink 5s infinite;
+  transform-origin: center;
+}
+
+@keyframes ink-blink {
+
+  0%,
+  2% {
+    transform: scaleY(0.15);
+  }
+
+  4%,
+  49% {
+    transform: scaleY(1);
+  }
+
+  51%,
+  53% {
+    transform: scaleY(0.15);
+  }
+
+  55%,
+  60% {
+    transform: scaleY(1);
+  }
+}
